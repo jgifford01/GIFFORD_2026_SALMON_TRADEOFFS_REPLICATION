@@ -67,29 +67,6 @@ paper/        figures and tables used in the paper
 paths.py      every folder the code reads or writes
 ```
 
-## Rebuilding the model inputs
-
-The model reads only `data/model_inputs/`, and the full run does not rebuild
-it. To rebuild it from the raw data, run `python run_pipeline.py --stages inputs`.
-Steps that write files need `--write` when run by hand:
-
-```bash
-python -m data_prep.s3_4_crop_costs --write         # crop costs, duty, Table 4 yields and prices
-python -m data_prep.s3_4_fixed_withdrawals --write  # rerun after any change to crop duty
-python -m data_prep.s3_2_inflow                     # then rebuild the inflows
-```
-
-Fixed withdrawals are recorded diversions minus crop duty, so they must be
-rebuilt whenever duty changes. 
-
-The raw crop files in `data/raw/ag_model/` (crop workbooks, CropSyst
-simulations, and the price and yield series used with them) are not in the
-replication package, because the CropSyst output is not public. Everything
-else runs without them. In their place, `s3_4_crop_costs.py` reads the values
-it needs from `data/model_inputs/crop_cost_inputs.json` and keeps the shipped
-Table 4 yields and prices (`crop_revenue.csv`); `a5_hay_costs.py` is skipped,
-and Table A8 ships prebuilt.
-
 ## A few modelling notes
 
 - Policies are named `agmax`, `nmax`, `mifr` and `wmax` in the code and
