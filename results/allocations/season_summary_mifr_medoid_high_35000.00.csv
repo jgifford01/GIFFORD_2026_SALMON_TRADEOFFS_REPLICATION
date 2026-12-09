@@ -1,2 +1,0 @@
-hydrograph,WTP,policy,agmax_benefit,benefit,benefit_gain_from_agmax,ag_opportunity_cost,gains_from_reallocation,allocation_objective_value,success,message,solver,solver_status,is_dcp,residual_check_passed,solve_time_seconds,max_route_flow_residual_cfs,max_scaled_balance_residual
-medoid,35000.0,mifr,4567127.253192572,5375143.6781782685,808016.4249856966,8584560.75275892,-7776544.327773224,-8584560.75275892,True,CLARABEL: optimal,CLARABEL,optimal,True,True,0.021747289,7.225158924484276e-07,1.8578214060105794e-10
