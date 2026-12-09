@@ -16,14 +16,13 @@ python run_pipeline.py --include-slow
 
 The full run takes a few minutes on my laptop. It writes intermediate
 results to `results/`, LaTeX tables to `paper/tables/` and figures to
-`paper/figures/`. Each step's output goes to `results/logs/`, and the run stops
-at the first step that fails.
+`paper/figures/`. Each step's output goes to `results/logs/`.
 
 ## Figures and tables
 
 | Paper | Script | Output |
 |---|---|---|
-| Figure 1 | made separately in GIS | not in this package |
+| Figure 1 | made separately on GIS platform | -- |
 | Figure 2 | `figures/fig02_network.py` | `paper/figures/figure_2_network.pdf` |
 | Figure 3 | `figures/fig03_discharge.py` | `paper/figures/figure_3_discharge.pdf` |
 | Figure 4 | `figures/fig04_marginal_benefits_costs.py` | `paper/figures/figure_4_marginal_benefits_costs.pdf` |
