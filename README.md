@@ -81,4 +81,4 @@ paths.py      every folder the code reads or writes
   takes what reaches its intake under Ag-max.
 - Clarabel is the solver. Every solution is rerouted through the network
   and checked for water balance; each summary file in `results/` records the
-  solver status and these checks. 
+  solver status and these checks.
