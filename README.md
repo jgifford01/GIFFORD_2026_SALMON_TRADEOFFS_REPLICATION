@@ -5,7 +5,7 @@ Recovery."
 
 ## Quick start
 
-You need Python 3.12 (tested with 3.12.6). From this folder:
+From this folder:
 
 ```bash
 python3.12 -m venv venv
