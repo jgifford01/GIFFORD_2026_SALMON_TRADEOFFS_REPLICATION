@@ -1,9 +1,7 @@
 # Spatiotemporal tradeoffs in streamflow augmentation
 
-Code for "Spatiotemporal Tradeoffs in Streamflow Augmentation for Salmonid
-Recovery." The model chooses weekly irrigation curtailments in the lower
-Wenatchee Basin to trade crop losses against spring Chinook abundance, and
-solves each case as a convex program in CVXPY.
+Code for Gifford et al. (2026) "Spatiotemporal Tradeoffs in Streamflow Augmentation for Salmonid
+Recovery." 
 
 ## Quick start
 
