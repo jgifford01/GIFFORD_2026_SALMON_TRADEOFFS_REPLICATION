@@ -5,7 +5,7 @@ Recovery."
 
 ## Quick start
 
-From this folder:
+From this folder paste the following into your terminal:
 
 ```bash
 python3.12 -m venv venv
