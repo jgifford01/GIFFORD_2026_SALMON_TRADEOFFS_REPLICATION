@@ -37,7 +37,7 @@ results to `results/`, LaTeX tables to `paper/tables/` and figures to
 | Tables 1, A4, A7 | written by hand in `tables/manual/`, copied by `tables/manuscript.py` | `paper/tables/` |
 
 Script names follow the paper: `s4_1_policies.py` goes with Section 4.1,
-`a6_sensitivity.py` with Appendix A.6, `fig04_*` with Figure 4, and so on.
+`a6_sensitivity.py` with Appendix A.6 and so on.
 
 ## Where the equations live
 
