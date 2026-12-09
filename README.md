@@ -14,7 +14,7 @@ pip install -r requirements.txt
 python run_pipeline.py --include-slow
 ```
 
-The full run takes about three minutes on a laptop. It writes intermediate
+The full run takes a few minutes on my laptop. It writes intermediate
 results to `results/`, LaTeX tables to `paper/tables/` and figures to
 `paper/figures/`. Each step's output goes to `results/logs/`, and the run stops
 at the first step that fails.
