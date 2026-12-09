@@ -1,4 +1,4 @@
-# Spatiotemporal tradeoffs in streamflow augmentation: code
+# Spatiotemporal tradeoffs in streamflow augmentation
 
 Code for "Spatiotemporal Tradeoffs in Streamflow Augmentation for Salmonid
 Recovery." The model chooses weekly irrigation curtailments in the lower
