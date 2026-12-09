@@ -67,19 +67,6 @@ paper/        figures and tables used in the paper
 paths.py      every folder the code reads or writes
 ```
 
-## Running part of the pipeline
-
-```bash
-python run_pipeline.py --list                  # show every step and what it writes
-python run_pipeline.py --only fig06_wmax       # run one or more steps by name
-python run_pipeline.py --costs-changed         # only steps that use crop costs
-python -m figures.fig06_wmax                   # run a script directly, from this folder
-```
-
-Without `--include-slow`, the run skips Figure 4. Scripts are modules, so
-run them with `python -m folder.script` from this folder, not from inside
-their own folder.
-
 ## Rebuilding the model inputs
 
 The model reads only `data/model_inputs/`, and the full run does not rebuild
@@ -93,8 +80,7 @@ python -m data_prep.s3_2_inflow                     # then rebuild the inflows
 ```
 
 Fixed withdrawals are recorded diversions minus crop duty, so they must be
-rebuilt whenever duty changes. `python -m data_prep.s3_2_hydrology_download --download`
-refreshes the gauge and snowpack downloads, which takes about 40 minutes.
+rebuilt whenever duty changes. 
 
 The raw crop files in `data/raw/ag_model/` (crop workbooks, CropSyst
 simulations, and the price and yield series used with them) are not in the
@@ -118,5 +104,4 @@ and Table A8 ships prebuilt.
   takes what reaches its intake under Ag-max.
 - Clarabel is the solver. Every solution is rerouted through the network
   and checked for water balance; each summary file in `results/` records the
-  solver status and these checks. Four of the pear-ratio and fixed-share runs
-  end as `optimal_inaccurate` but pass the checks.
+  solver status and these checks. 
